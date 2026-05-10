@@ -1,0 +1,23 @@
+// 3 Scegliere cosa guardare su Netflix
+
+STEP 1
+Accendo lo schermo
+Accedo al mio account Netflix
+
+Sondaggio sui gusti dei presenti
+Controllo il tempo a disposizione
+Controllo sullo stato dei presenti
+Valutare un film consigliato
+Valutare una serie tv
+
+STEP 2
+
+SE abbiamo tanto tempo E i presenti non sono assonnati
+   propongo un film della TOP 10 di Netflix
+ALTRIMENTI propongo un corto/medio-metraggio
+ALTRIMENTI propongo una serie tv con pochi e brevi episodi
+
+SE il contenuto video mette d'accordo tutti E rispetta le tempistiche
+   seleziono il contenuto
+   pasto play
+ALTRIMENTI continuo la ricerca del contenuto video

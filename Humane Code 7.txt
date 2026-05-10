@@ -1,0 +1,34 @@
+// 7 Scansionare un documento su più fogli fronte-retro
+
+Step 1
+
+Prendo la pratica cartacea
+Accendo la stampante
+Imposto la stampante in scanner
+
+Step 2
+PER OGNI foglio della pratica cartacea
+   Posiziono il fronte del foglio nella stampante
+   Scansiono il foglio
+   SE la scansione è venuta bene
+      la salvo
+   ALTRIMENTI riscansiono il fronte del foglio
+
+Controllo SE OGNI foglio ha un retro
+   SE ha un retro
+      scansiono il retro del foglio
+      1. SE la scansione è venuta bene
+         la salvo
+      2. ALTRIMENTI riscansiono il fronte del foglio
+   ALTRIMENTI PASSO AL PROSSIMO foglio da scansionare
+
+Step 3
+Accendo il pc
+Accedo al mio account
+Creo una cartella sul pc
+Sposto tutte le scansioni nella nuova cartella
+PER OGNI scansione rinomino il file
+
+Spengo il pc
+Spengo la stampante
+Rimetto le pratiche cartacee nel loro posto

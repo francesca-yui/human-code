@@ -1,0 +1,25 @@
+// 8 Contare i posti a tavola di 2 in 2
+
+controllo il numero totale degli invitati
+Apro il ripostiglio delle sedie
+Inizio a disporre le sedie attorno alla tavola
+
+PER OGNI invitato famiglia:
+Prendo una sedia e la posiziono al tavolo
+
+RIPETO il controllo della tavola FINCHE' non ho verificato ogni lato:
+Conto le sedie di 2 in 2
+
+SE il numero di sedie contate è uguale al numero degli invitati
+    ALLORA la tavola è pronta e non servono segnaposto.
+    
+ALTRIMENTI SE il conteggio finale è inferiore al numero degli invitati
+    ALLORA vado a prendere la sedia mancante
+    La aggiungo alla tavola
+    
+ALTRIMENTI se le sedie sono troppe
+    tolgo la sedia in più
+
+Controllo la disposizione finale
+FINCHE NON sono tutti seduti a tavola
+NON si inizia il pranzo

@@ -1,0 +1,58 @@
+// 1 fare la spesa seguendo una lista
+
+Creo una lista della spesa
+
+STEP 1
+Apro il frigorifero
+
+PER OGNI prodotto controllo 
+    SE è finito/quasi O scaduto
+        ALLORA lo segno nella lista della spesa
+        ALTRIMENTI non lo segno nella lista della spesa
+
+Apro la dispensa
+Controllo le croccantini per Ricky
+    SE sono finite/quasi O scaduto
+        ALLORA le segno nella lista della spesa
+        ALTRIMENTI non lo segno nella lista della spesa
+
+Prendo lista della spesa, il coupon e portafoglio con i contanti
+Esco di casa
+
+STEP 2
+Al supermercato
+Prendo il carrello
+Prendo il lettore automatico di autoscansione spesa
+
+PER OGNI prodotto nella lista della spesa
+Cerco il prodotto nella corsia corretta
+
+    SE il prodotto è nello scaffale
+        ALLORA  lo scansiono con il lettore
+                lo metto nel carrello
+                lo segno nella lista della spesa
+        1. ALTRIMENTI chiedo il prodotto all'assistenza
+                SE mi rispondono dove posso trovarlo
+                mi dirigo nella corsia corretta
+                lo trovo sullo scaffale
+                lo scansiono con il lettore
+                lo metto nel carrello
+                lo segno nella lista della spesa 
+        2. ALTRIMENTI verifico che ci sia un prodotto alternativo
+                    a. SE trovo il prodotto alternativo
+                        ALLORA  lo scansiono con il lettore
+                                lo metto nel carrello
+                                lo segno nella lista della spesa
+                    b. SE non trovo il prodotto alternativo
+                        ALLORA segno nella lista della spesa che manca
+
+Controllo il totale sul lettore di scansione automatico,
+    SE il totale è inferiore alla somma del coupon e dei contanti
+        ALLORA posso aggiungere nel carrello gli snack extra
+        ALTRIMENTI niente snack extra
+
+Mi dirigo alle casse automatiche
+Pago con il coupon e i contanti presenti nel potafoglio
+Insacchetto tutti i prodotti della lista della spesa e eventuali snack
+Esco dal supermercato
+Ritorno a casa

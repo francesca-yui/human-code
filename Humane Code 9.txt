@@ -1,0 +1,31 @@
+// 9 Caricare una foto su Instagram
+
+STEP 1
+
+Apro app foto del cellulare
+PER OGNI foto scattate durante le vacanze
+
+SE la foto dei paesaggi è sfuocata O l'inquadratura è storta
+    ALLORA la elimino
+    ALTRIMENTI la seleziono tra i preferiti
+
+PER OGNI foto IN preferiti
+    SE il paesaggio è mozzafiato E l'inquadratura è a fuoco
+    ALLORA la seleziono per la pubblicazione su Instagram
+
+STEP 2
+Apro l'app di Instagram
+Carico nelle bozze la foto del paesaggio mozzafiato
+
+PER OGNI filtro disponibile
+    SE il filtro migliora il contrasto E i colori più vividi
+        ALLORA seleziono il filtro
+    ALTRIMENTI PASSO AL PROSSIMO filtro
+    RIPETO la prova filtri FINCHE non trovo il filtro migliore
+    SE NON trovo il filtro migliore
+        ALLORA regolo manualmente saturazione e vividezza
+
+STEP 3
+Aggiungo copy, location, musica e tag
+Pubblico la foto su Instagram
+

@@ -1,0 +1,42 @@
+// 4 Preparare le lasagne alla bolognese
+
+STEP 1
+Vado in cucina
+Prendo la ricetta delle lasagne alla bolognese della nonna
+Leggo la ricetta della nonna
+Preparo gli utensili e gli ingredienti necessari 
+
+PER OGNI ingrediente 
+	controllo se ho l'ingrediente a casa
+
+SE ho l'ingrediente a casa
+	peso l'ingrediente come da ricetta
+	lo metto da parte
+ALTRIMENTI segno l'ingrediente nella lista della spesa
+
+SE ho tutti gli ingredienti in casa
+	PASSO AL PROSSIMO STEP
+ALTRIMENTI vado a fare la spesa
+
+STEP 2
+Rileggo la procedura della ricetta della nonna
+Prendo una pirofila
+
+Sul fondo della pirofila mettere 2 mestoli di ragù
+dopodiché seguire con gli strati di
+2 sfoglie di pasta
+2 mestoli di ragù
+2 cucchiai di besciamella
+FINCHE non si esauriscono gli ingredienti E/O si riempie la pirofila
+
+STEP 3
+Rileggo la ricetta della nonna
+Accendere il forno
+Imposto la temperatura e modalità seguendo la ricetta
+Metto in forno la pirofila di lasagne
+Imposto il timer
+
+Al suono del timer
+SE le lasagne sono cotte
+	le sforno e le servo a tavola
+ALTRIMENTI le lascio ancora in forno per qualche minuto

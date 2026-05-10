@@ -1,0 +1,36 @@
+// 6 Ordinare una pizza
+
+STEP 1
+
+Prendo il menù della pizza d'asporto
+
+PER OGNI pizza leggo gli ingredienti
+    1. SE mi piacciono gli ingredienti
+        scelgo la pizza
+    2. ALTRIMENTI continuo con la prossima pizza
+FINCHE non terminano le pizze del menù
+
+STEP 2
+
+Prendo il cellulare
+Digito il numero della pizzeria da asporto
+Chiamo la pizzeria
+Ordino la pizza scelta 
+Lascio i recapiti
+Attendo la conferma dell'ordina
+Aspetto la pizza
+
+STEP 3
+
+SE la pizza è arrivata
+Controllo che la pizza
+    1. SE è quella corretta scelta da me
+       ALLORA la mangio
+    2. ALTRIMENTI chiamo la pizzeria per informarli dell'ordine scorretto
+
+STEP 4
+
+SE NON riesco a mangiare tutte le fette di pizza
+ALLORA metto le fette avanzate in una schiscetta
+       le conservo in frigorifero
+   

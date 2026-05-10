@@ -1,0 +1,29 @@
+// 5 Comprare qualcosa su Amazon 
+
+STEP 1
+
+Prendo un dispositivo
+Accedo all'account di Amazon
+Imposto il mio budget
+Controllo le tempistiche di spedizione
+
+Creo una lista regali
+Aggiungo alla lista regali la lampada da tavolo
+Aggiungo alla lista regali una penna stilografica
+Aggiungo alla lista regali un buon libro
+
+STEP 2
+
+PER OGNI articolo della lista regali
+    cerco l'articolo regalo su Amazon
+
+PER OGNI articolo regalo
+    Controllo il budget
+    Controllo se è un articolo Prime
+    Controllo i tempi di spedizione
+
+SE articolo regalo è in budget E arriva entro il compleanno
+    acquisto articolo regalo
+ALTRIMENTI passo al prossimo articolo regalo
+
+

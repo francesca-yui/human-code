@@ -1,0 +1,15 @@
+// 2 Aprire un pacchetto di figurine
+
+Prendo il pacchetto delle figurine
+Prendo l'album delle figurine
+Prendo il mazzetto delle doppie figurine
+
+Apro il pacchetto di figurine
+
+PER OGNI figurina controllo
+    SE è presente dell'album
+       la metto assieme al mazzo delle doppie
+    ALTRIMENTI la attacco nell'album
+
+SE ho diverse doppie
+sabato le scambio con gli amici

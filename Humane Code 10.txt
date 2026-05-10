@@ -1,0 +1,25 @@
+// 10 Attraversare la strada
+
+STEP 1
+Esco di casa
+Raggiungo un incrocio che devo attraversare
+
+STEP 2
+SE le strisce pedonali sono visibili E c’è un semaforo
+    ALLORA mi posiziono davanti al pulsante di chiamata
+    ALTRIMENTI SE ci sono solo le strisce pedonali
+    ALLORA mi fermo sul marciapiede
+
+SE NON c'è un semaforo:
+Guardo a destra e sinistra
+    SE un veicolo si ferma O la strada è libera
+        ALLORA attraverso la strada
+    ALTRIMENTI resto fermo e aspetto il passaggio del veicolo
+
+ALTRIMENTI se c'è un semaforo:
+    FINCHE' il semaforo è rosso O giallo
+        Rimango sul marciapiede
+    SE il semaforo è VERDE
+        ALLORA attraverso la strada
+
+Proseguo per la mia destinazione
